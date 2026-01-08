@@ -1,0 +1,33 @@
+*.iml
+.kotlin
+.gradle
+**/build/
+xcuserdata
+!src/**/build/
+local.properties
+gradle.properties
+.idea
+.DS_Store
+captures
+.externalNativeBuild
+.cxx
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcuserdata/WorkspaceSettings.xcsettings
+node_modules/
+
+# Markdown files (except README.md)
+*.md
+!README.md
+
+# GPG/PGP and key files
+*.gpg
+*.pgp
+public_key.asc
+publickey.asc
+
+# Shell scripts
+*.sh
